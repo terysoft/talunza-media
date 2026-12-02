@@ -1,5 +1,6 @@
 import './globals.css';
 import './mobile-overrides.css';
+import './brand-2027.css';
 import type { Metadata } from 'next';
 
 const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL ?? 'https://talunza.co.zw/media').replace(/\/$/, '');
@@ -41,5 +42,5 @@ const mediaSchema = {
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
-  return <html lang="en"><head><script defer src="https://talunza.co.zw/analytics-loader.js"></script></head><body>{children}<script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(mediaSchema) }} /></body></html>;
+  return <html lang="en"><head>{process.env.NEXT_PUBLIC_ENABLE_ANALYTICS === '1' && <script defer src="/analytics-loader.js"></script>}</head><body>{children}<script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(mediaSchema) }} /></body></html>;
 }

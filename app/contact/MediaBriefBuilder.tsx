@@ -27,7 +27,7 @@ export default function MediaBriefBuilder(){
   return <section className={styles.panel} aria-labelledby="media-brief-title">
     <p className="eyebrow dark">PRIVATE PROJECT BRIEF</p>
     <h2 id="media-brief-title">Prepare a quote request.</h2>
-    <p>Describe the job in your own words. Review the message before deciding whether to open WhatsApp. Nothing is sent automatically.</p>
+    <p>Describe the job in your own words. Review the message before deciding whether to open WhatsApp. Nothing is sent automatically. Do not include passwords, private learner records, confidential client files or other sensitive material in this first brief.</p>
     <form className={styles.form} method="post" hidden={!hydrated} onSubmit={prepare}>
       <label>Project type
         <select required value={brief.category} onChange={e=>change('category',e.target.value)}>
