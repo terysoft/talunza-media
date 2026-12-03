@@ -1,4 +1,7 @@
+import {mediaRouteMetadata} from '../media-route-metadata';
 import {Footer,Header,PageHero,whatsapp} from '../site';
+
+export const metadata = mediaRouteMetadata('ai-studio', 'AI Studio', 'AI-assisted creative production, storyboarding, editing, voice and media workflows with human review in Zimbabwe.');
 
 const tools=[['Concept & script','Use AI to explore angles, structure scenes, tighten scripts and generate alternate treatments before production.'],['Storyboard & shot planning','Translate ideas into shot lists, camera language, visual references and practical production plans.'],['Continuity & scene control','Build reusable character, wardrobe, prop and place references; control transitions and variations instead of relying on isolated prompts.'],['Draft-to-final generation','Prototype cheaply and quickly, lock the shots that work, then spend higher-quality generation or finishing effort only on selected material.'],['Audio & voice','Clean dialogue, design ambience, explore voice and music workflows and keep consent and context in control.'],['Edit, VFX & repair','Combine real and generated material, repair weak moments, add titles/subtitles and use selective generative effects only where they improve the story.'],['Quality control & mastering','Check identity drift, motion, text, audio, aspect ratio, resolution and compression before final delivery.'],['Workflow automation','Track references, prompts, versions, approvals, metadata and reusable production steps so good results can be repeated.']];
 

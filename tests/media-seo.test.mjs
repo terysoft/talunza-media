@@ -28,6 +28,7 @@ test('AI Studio drafts are preserved and do not inherit a forced nested canonica
   assert.ok(!metadata.includes('ai-studio'));
   const main=read('app/ai-studio/page.tsx');
   assert.ok(main.includes('AIStudio'));
+  assert.ok(main.includes("mediaRouteMetadata('ai-studio',"));
   // Canonicals for future /voice and /hook-lab pages are owned by those draft PRs.
 });
 
