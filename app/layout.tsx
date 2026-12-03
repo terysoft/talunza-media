@@ -42,5 +42,5 @@ const mediaSchema = {
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
-  return <html lang="en"><head>{process.env.NEXT_PUBLIC_ENABLE_ANALYTICS === '1' && <script defer src="/analytics-loader.js"></script>}</head><body>{children}<script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(mediaSchema) }} /></body></html>;
+  return <html lang="en"><head>{process.env.NEXT_PUBLIC_ENABLE_ANALYTICS === '1' && <script defer src="/analytics-loader.js"></script>}</head><body><div className="tlz-company-bridge" data-tlz-company-bridge="1"><div className="tlz-company-bridge-inner"><a className="tlz-company-home" href="/">TALUNZA home</a><nav aria-label="TALUNZA divisions"><a href="/technical/">Technical Services</a><a href="/media/" aria-current="true">Media</a><a href="https://academy.talunza.co.zw/">Academy</a></nav></div></div>{children}<script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(mediaSchema) }} /></body></html>;
 }
